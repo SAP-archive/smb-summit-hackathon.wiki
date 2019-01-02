@@ -1,5 +1,5 @@
 # SMB Summit 2019 Hackathon
-[Overview](Home) | [Logistics](Logistics)| [Build Blocks](BuildBlocks) | [Experts](Experts)
+[Overview](Home) | [Logistics](Logistics) | [Build Blocks](BuildBlocks) | [Experts](Experts)
 
 [![SAP](https://i.imgur.com/S8BS6PX.png)](https://sap.com)
 
