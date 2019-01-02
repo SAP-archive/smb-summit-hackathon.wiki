@@ -1,14 +1,15 @@
 [Overview](Home) | [Logistics](Logistics)| [Build Blocks](BuildBlocks) | [Experts](Experts)
 
-During the first day of each [SMB Innovation Summit 2019](https://smbsummit2019.com/locations) we will host a creative coding session to enable SAP Partners in how to create solutions for the intelligent enterprise. 
+## Where and when
+We will host the Hackathon in all 3 locations of the SMB Summit 2019. Detailed information can be found in the [official event page](https://smbsummit2019.com/locations)
 
-As a participant, your team will be provided with a set of enablement resources, so called [Build Blocks](BuildBlocks), to help you get started with technologies like Machine Learning, IoT, Blockchain and others. 
+**Location**: Bangkok - Thailand - **March 12th**
 
-You can decide to build a prototype from scratch or to enhance your current SAP Business One or Business ByDesign solution with said [Build Blocks](BuildBlocks). [SAP Experts](Experts) will be in loco and remotely supporting you.
+**Location**: Nice - France - **April 2nd**
 
-At the end of the day, a panel of judges picks the winners who are awarded prizes and also will have the opportunity to present their prototype in the main keynote session on the following day.
+**Location**: Orlando - USA - **June 18**
 
-
-
+## Other info
+Such as hotels, registrations and more. Please refer [SMB Summit 2019 website](https://smbsummit2019.com/locations)
 
 
