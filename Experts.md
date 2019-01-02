@@ -21,4 +21,4 @@ We will have local and also remote resources during the hackathon day in order t
 ### ByD Product Expert and Development Architect
 * Knut Heusermann - [SAP Community](https://people.sap.com/knut.heusermann#overview)
 * Murthy V - [SAP Community](https://people.sap.com/murthy.v#overview)
-* Tesfaldet Negash -  [SAP Community]() | [Twitter]()
+* Tesfaldet Negash
