@@ -6,7 +6,7 @@
 
 [Overview](Home) | [Logistics](Logistics)| [Build Blocks](BuildBlocks) | [Experts](Experts)
 
-During the first day of each [SMB Innovation Summit 2019](https://smbsummit2019.com/locations) we will host a creative coding session to enable SAP Partners in how to create solutions for the intelligent enterprise. 
+During the first day of each [SMB Innovation Summit 2019](https://smbsummit2019.com/locations) we will host a creative coding session to enable SAP Partners in how to develop solutions for the Intelligent Enterprise. 
 
 As a participant, your team will be provided with a set of enablement resources, so called [Build Blocks](BuildBlocks), to help you get started with technologies like Machine Learning, IoT, Blockchain and others. 
 
