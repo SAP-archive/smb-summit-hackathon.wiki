@@ -1,4 +1,4 @@
-[Overview](Home) | [Logistics](Logistics) | [Build Blocks](BuildBlocks) | [Experts](Experts)
+[Overview](Home) | [Logistics](Logistics) | [Build Blocks](BuildBlocks) | [Experts](Experts) | [FAQ](FAQ)
 
 ## Where and when
 We will host the Hackathon in all 3 locations of the SMB Summit 2019. Detailed information can be found in the [official event page](https://smbsummit2019.com/locations)
