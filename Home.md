@@ -1,10 +1,9 @@
 # SMB Summit 2019 Hackathon
+[Overview](Home) | [Logistics](Logistics)| [Build Blocks](BuildBlocks) | [Experts](Experts)
 
 [![SAP](https://i.imgur.com/S8BS6PX.png)](https://sap.com)
 
 *Your chance to experiment the latest SAP Technologies with support from our experts*
-
-[Overview](Home) | [Logistics](Logistics)| [Build Blocks](BuildBlocks) | [Experts](Experts)
 
 During the first day of each [SMB Innovation Summit 2019](https://smbsummit2019.com/locations) we will host a creative coding session to enable SAP Partners in how to develop solutions for the Intelligent Enterprise. 
 
