@@ -19,7 +19,7 @@ From 1 to 5 people
 A prototype or proof of concept that helps small and medium business to become [Intelligent Enterprises](https://github.com/B1SA/hackathon/wiki/BuildBlocks#intelligent-enterprise). You can create it from scratch or base it on a current solution as long as you make use of our [Build Blocks](Build Blocks)
 
 ### What are the awards?
-The 1st place team will come up on stage in the main keynote and demo their prototype to the entire summits' audience. Other prizes are also being defined atm.
+The 1st place team will come up on stage in the main keynote and demo their prototype to the entire summits' audience. Other prizes are also being defined at the moment.
 
 ### What are the judgement criteria?
 * Innovation: How creative is the solution? 
