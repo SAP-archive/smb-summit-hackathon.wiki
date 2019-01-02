@@ -10,15 +10,15 @@ We will have local and also remote resources during the hackathon day in order t
 * Trinidad Martinez - [SAP Community]() | [Twitter](https://twitter.com/mendesthix)
 * Yatsea Li - [SAP Community](https://people.sap.com/yatsea.li#overview) | [Twitter](https://twitter.com/YatseaLi)
 
-### Innovation Labs developers
+### Innovation Labs Developers
 * Martin Du - [GitHub](https://github.com/martinambition?tab=repositories)
 * Ann Zhang
 
-### B1 Solution Expert:
+### B1 Solution Experts:
 * Darius Heydarian - [SAP Community](https://people.sap.com/darius.heydarian#overview) | [Twitter](https://twitter.com/dariusheydarian)
 * Jacob Tan - [SAP Community](https://people.sap.com/jacobtan89#overview) | [Twitter](https://twitter.com/jacobahtan)
 
-### ByD Product Expert and Development Architect
+### ByD Product Experts and Development Architects
 * Knut Heusermann - [SAP Community](https://people.sap.com/knut.heusermann#overview)
 * Murthy V - [SAP Community](https://people.sap.com/murthy.v#overview)
 * Tesfaldet Negash
