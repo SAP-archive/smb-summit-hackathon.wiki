@@ -13,7 +13,7 @@ You can decide to build a prototype from scratch or to enhance your current SAP 
 
 At the end of the day, a panel of judges picks the winners who are awarded prizes and also will have the opportunity to present their prototype in the main keynote session on the following day.
 
-We look forward to meet you in the summits and check what amazing solutions you can deliver. Check our [FAQ](FAQ) sessions if you have questions and good luck! 😊
+We look forward to meet you in the summits and check what amazing solutions you can deliver. Check our [FAQ](FAQ) if you have questions and good luck! 😊
 
 
 
