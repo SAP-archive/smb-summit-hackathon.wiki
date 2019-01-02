@@ -18,6 +18,7 @@ Here are the areas covered, linked to simple overviews:
 * [Spatial Services](https://blogs.sap.com/2018/06/06/sap-hana-spatial-services-available/)
 * [Alexa Skill Kit (Amazon Echo)](https://developer.amazon.com/alexa-skills-kit)
 * [Predictive Service](#)
+* [Cloud Application Programming Model](https://blogs.sap.com/2018/06/05/introducing-the-new-application-programming-model-for-sap-cloud-platform/)
 
 ### Intelligent Enterprise
 
