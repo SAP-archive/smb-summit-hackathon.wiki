@@ -20,6 +20,10 @@ Here are the areas covered, linked to simple overviews:
 * [Predictive Service](#)
 * [Cloud Application Programming Model](https://blogs.sap.com/2018/06/05/introducing-the-new-application-programming-model-for-sap-cloud-platform/)
 
+### Additional Hardware
+We will also provide hardware to support you develop your idea such as:
+Amazon Echo for voice interfaces, HD Cameras for image recognition, dash buttons and sensors to be used with IoT
+
 ### Intelligent Enterprise
 
 The Intelligent Enterprise refers to a management approach that applies technology and new service paradigms to the challenge of improving business performance<sup>[1](https://en.wikipedia.org/wiki/Intelligent_enterprise)</sup>
