@@ -1,4 +1,4 @@
-# SMB Summit 2019 Hackathon
+## Logistics
 
 [![SAP](https://i.imgur.com/S8BS6PX.png)](https://sap.com)
 
