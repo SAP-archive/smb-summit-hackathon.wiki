@@ -1,4 +1,4 @@
-[Overview](Home) | [Logistics](Logistics)| [Build Blocks](BuildBlocks) | [Experts](Experts)
+[Overview](Home) | [Logistics](Logistics) | [Build Blocks](BuildBlocks) | [Experts](Experts)
 
 [In this repository](https://github.com/B1SA/hackathon) we will provide sets of information to facilitate the consumption of many services. We call each of these sets a Build Block.
 
