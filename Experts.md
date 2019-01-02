@@ -10,7 +10,7 @@ We will have local and also remote resources during the hackathon day in order t
 * Trinidad Martinez - [SAP Community]() | [Twitter](https://twitter.com/mendesthix)
 * Yatsea Li - [SAP Community](https://people.sap.com/yatsea.li#overview) | [Twitter](https://twitter.com/YatseaLi)
 
-### Innovation Labs developers:
+### Innovation Labs developers
 * Martin Du - [GitHub](https://github.com/martinambition?tab=repositories)
 * Ann Zhang
 
