@@ -17,7 +17,7 @@ Here are the areas covered, linked to simple overviews:
 * [Recast.AI (chatbot)](https://recast.ai/)
 * [Spatial Services](https://blogs.sap.com/2018/06/06/sap-hana-spatial-services-available/)
 * [Alexa Skill Kit (Amazon Echo)](https://developer.amazon.com/alexa-skills-kit)
-* [Predictive Service]()
+* [Predictive Service](#)
 
 ### Intelligent Enterprise
 
