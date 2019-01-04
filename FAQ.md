@@ -25,7 +25,7 @@ The 1st place team will come up on stage in the main keynote and demo their prot
 ### What are the judgement criteria?
 * Innovation: How creative is the solution? 
 * Technical achievement: What technological problems had to be overcome to create this product?
-* Application: What kind of an impact will the solution make?
+* Application: What kind of business impact will the solution make?
 
 ### I am a developer, does it make sense for me?
 Absolutely! This is **THE** activity for developers attending to this year's summits.
