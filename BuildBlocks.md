@@ -24,17 +24,6 @@ Here are the areas covered, linked to simple overviews:
 We will also provide hardware to support you develop your idea such as:
 Amazon Echo for voice interfaces, HD Cameras for image recognition, dash buttons and sensors to be used with IoT
 
-### Intelligent Enterprise
-
-The Intelligent Enterprise refers to a management approach that applies technology and new service paradigms to the challenge of improving business performance<sup>[1](https://en.wikipedia.org/wiki/Intelligent_enterprise)</sup>
-
-[SAP believes that to become an Intelligent Enterprise](https://www.sap.com/uk/products/intelligent-enterprise.html), businesses need to invest in three key areas: an intelligent suite, intelligent technologies, and a digital platform.
-
-We aim to provide you everything needed to make your solution ready to the Intelligent Enterprise:
-* Intelligent Suites: [SAP Business One](https://www.sap.com/uk/products/business-one.html) and [SAP Business ByDesign](https://www.sap.com/uk/products/business-bydesign.html) environments
-* Digital Platform: [SAP Cloud Platform](https://cloudplatform.sap.com/index.html) Environments
-* Intelligent Technologies: Build blocks to plug and play on your code.
-
 
 
 
