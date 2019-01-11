@@ -15,7 +15,7 @@ Here are the areas covered, linked to simple overviews:
 * [Internet of Things](https://www.sap.com/uk/products/iot-platform-cloud.html)
 * [Machine Learning](https://www.sap.com/uk/products/machine-learning-foundation.html)
 * [Recast.AI (chatbot)](https://recast.ai/)
-* [Spatial Services](https://blogs.sap.com/2018/06/06/sap-hana-spatial-services-available/)
+* [SAPUI5 & Fiori](https://sapui5.hana.ondemand.com/)
 * [Alexa Skill Kit (Amazon Echo)](https://developer.amazon.com/alexa-skills-kit)
 * [Predictive Service](#)
 * [Cloud Application Programming Model](https://blogs.sap.com/2018/06/05/introducing-the-new-application-programming-model-for-sap-cloud-platform/)
