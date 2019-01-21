@@ -14,7 +14,7 @@ Here are the areas covered, linked to simple overviews:
 * [SAP Fiori iOS SDK](https://www.youtube.com/watch?v=OKY50mjGs7Q)
 * [Internet of Things](https://www.sap.com/uk/products/iot-platform-cloud.html)
 * [Machine Learning](https://www.sap.com/uk/products/machine-learning-foundation.html)
-* [Recast.AI (chatbot)](https://recast.ai/)
+* [Recast.AI (chatbot)](https://github.com/B1SA/hackathon/tree/master/recast)
 * [SAPUI5 & Fiori](https://sapui5.hana.ondemand.com/)
 * [Alexa Skill Kit (Amazon Echo)](https://developer.amazon.com/alexa-skills-kit)
 * [Predictive Service](#)
