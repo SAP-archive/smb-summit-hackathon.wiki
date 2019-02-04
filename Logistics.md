@@ -7,7 +7,7 @@ We will host the Hackathon in all 3 locations of the SMB Summit 2019. Detailed i
 
 **Location**: Nice - France - **April 2nd**
 
-**Location**: Orlando - USA - **June 18**
+**Location**: Orlando - USA - **June 18th**
 
 ## Other info
 Such as hotels, registrations and more. Please refer [SMB Summit 2019 website](https://smbsummit2019.com/locations)
