@@ -6,8 +6,8 @@ We will have local and also remote resources during the hackathon day in order t
 * Duncan Speidel - [SAP Community](https://people.sap.com/duncan.speidel#overview) | [Twitter](https://twitter.com/duncansb1)
 * Eddy Neveux - [SAP Community](https://people.sap.com/edward.neveux#overview) | [Twitter](https://twitter.com/Eddy_Nev)
 * Ralph Oliveira - [SAP Community](https://people.sap.com/ralph#overview) | [Twitter](https://twitter.com/Ralphive)
-* Thiago Mendes - [SAP Community](https://people.sap.com/thiago#overview) | [Twitter]()
-* Trinidad Martinez - [SAP Community]() | [Twitter](https://twitter.com/mendesthix)
+* Thiago Mendes - [SAP Community](https://people.sap.com/thiago#overview) | [Twitter](https://twitter.com/mendesthix)
+* Trinidad Martinez - [SAP Community](https://people.sap.com/mariatrinidad.martinezgea#overview) | [Twitter](https://twitter.com/TrinidadMGea)
 * Yatsea Li - [SAP Community](https://people.sap.com/yatsea.li#overview) | [Twitter](https://twitter.com/YatseaLi)
 
 ### Innovation Labs Developers
