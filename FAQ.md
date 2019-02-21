@@ -22,7 +22,7 @@ A prototype or proof of concept that helps small and medium business to become [
 ### What are the awards?
 The 1st place team will come up on stage in the main keynote and demo their prototype to the entire summits' audience. Also will receive a kit with several Lenovo products. A Smart Tab with Alexa built in, a Tablet, the AR game Jedi Challenge and a Backpack.
 
-### What is the judgement criteria?
+### What are the judgement criteria?
 * Innovation: How creative is the solution? 
 * Technical achievement: What technological problems had to be overcome to create this product?
 * Application: What kind of business impact will the solution make?
