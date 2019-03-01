@@ -1,6 +1,6 @@
 [Overview](Home) | [Logistics](Logistics) | [Build Blocks](BuildBlocks) | [Crew](Crew) | [FAQ](FAQ)
 
-This project is result of the joined effort of many incredible minds. Some of them will be *in loco* to help you with your challenges. Others worked in the backstage and organization. Without them, we wouldn't  deliver this great initiative.
+This project is result of the joined effort of many incredible minds. Some of them will be *in loco* to help you with your challenges. Others worked in the backstage and organization. Without them, we wouldn't be able to  deliver this great initiative.
 
 ### Coordination
 * Ralph Oliveira - [SAP Community](https://people.sap.com/ralph#overview) | [Twitter](https://twitter.com/Ralphive)
