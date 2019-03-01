@@ -23,6 +23,6 @@ This project is result of the joined effort of many incredible minds. Some of th
 * Paulo Almeida - [Twitter](https://twitter.com/pauloalmeidasme)
 * Michael Linares - [Website](http://tasman.es/)
 
-### Meeting Minutes writing and Change Requester
+### Meeting Minutes writing, Change Requester and Vision Provider
 * Gianluigi Bagnoli - [Twitter](https://twitter.com/GianluigiTweet)
 
