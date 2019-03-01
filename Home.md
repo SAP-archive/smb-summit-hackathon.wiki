@@ -1,6 +1,6 @@
 # SMB Summit 2019 Hackathon - Deliver the Intelligent Enterprise
 ### 
-[Overview](Home) | [Logistics](Logistics) | [Build Blocks](BuildBlocks) | [Experts](Experts) | [FAQ](FAQ)
+[Overview](Home) | [Logistics](Logistics) | [Build Blocks](BuildBlocks) | [Crew](Crew) | [FAQ](FAQ)
 
 [![SAP](https://i.imgur.com/S8BS6PX.png)](https://sap.com)
 
