@@ -31,7 +31,7 @@ The 1st place team will come up on stage in the main keynote and demo their prot
 Absolutely! This is **THE** activity for developers attending to this year's summits.
 
 ### I am NOT a developer, does it make sense for me?
-We highly encourage you to. Even without coding skills, you can contribute with ideas and foment the creativity of your team from a non technical perspective.
+We highly encourage you to. Even without coding skills, you can contribute with ideas and foment the creativity of your team from a non technical perspective. You can also make the final presentation of the prototype your team developed. A good pitch is a very good skill for wining the hackathon.
 
 ### Who should I contact in case of questions?
 Send an email to ralph[dot]oliveira[at]sap.com or ping me on [Twitter](https://twitter.com/ralphive)
