@@ -30,7 +30,7 @@ The 1st place team will come up on stage in the main keynote and demo their prot
 ### I am a developer, does it make sense for me?
 Absolutely! This is **THE** activity for developers attending to this year's summits.
 
-### I am NOT a developer, does it make sense for me?
+### I am NOT a developer, does it make sense to me?
 We highly encourage you to. Even without coding skills, you can contribute with ideas and foment the creativity of your team from a non technical perspective. You can also make the final presentation of the prototype your team developed. A good pitch is a very good skill for wining the hackathon.
 
 ### Who should I contact in case of questions?
