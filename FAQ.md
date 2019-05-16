@@ -20,7 +20,9 @@ From 1 to 5 people
 A prototype or proof of concept that helps small and medium business to become [Intelligent Enterprises](https://github.com/B1SA/hackathon/wiki/BuildBlocks#intelligent-enterprise). You can create it from scratch or base it on a current solution as long as you make use of our [Build Blocks](BuildBlocks)
 
 ### What are the awards?
-The 1st place team will come up on stage in the main keynote and demo their prototype to the entire summits' audience. Also will receive a kit with several Lenovo products. A Smart Tab with Alexa built in, a Tablet, the AR game Jedi Challenge and a Backpack.
+The 1st place team will come up on stage in the main keynote. It will also receive a kit with several Lenovo products. A Smart Tab with Alexa built in, a Tablet, the AR game Jedi Challenge and a Backpack.
+The winner also receive a voucher of 100% discount for an SAP Certification of the solution.
+The other 2 finalists will receive a voucher of 30% off.
 
 ### What are the judgement criteria?
 * Innovation: How creative is the solution? 
