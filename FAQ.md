@@ -21,8 +21,7 @@ A prototype or proof of concept that helps small and medium business to become [
 
 ### What are the awards?
 The 1st place team will come up on stage in the main keynote. It will also receive a kit with several Lenovo products. A Smart Tab with Alexa built in, a Tablet, the AR game Jedi Challenge and a Backpack.
-The winner also receive a voucher of 100% discount for an SAP Certification of the solution.
-The other 2 finalists will receive a voucher of 30% off.
+The winner also receive a voucher of 100% discount for a B1 or ByD SAP Certification of the solution. The other 2 finalists will receive a voucher of 30% off. The vouchers can be claimed if/once the POCs are converted into products within 2019.
 
 ### What are the judgement criteria?
 * Innovation: How creative is the solution? 
