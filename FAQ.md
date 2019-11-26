@@ -8,20 +8,28 @@ It's a creative coding session where people assembly teams and develop a prototy
 It will cover the entire first day of the event. Initially 7 hours, possibly more.
 
 ### Who can attend?
-Everybody registered to the [SMB Innovation Summit 2019](https://smbsummit2019.com) can be a part of the hackathon. 
+Everybody registered to the [SAP SMB Innovation Summit](https://smbinnovationsummit.com/locations) can be a part of the hackathon. 
 
 ### Does it have costs?
 No
+
+### How to register?
+Check the [Logistics page](Logistics) 
 
 ### How big are the teams?
 From 1 to 5 people
 
 ### What do I need to create?
-A prototype or proof of concept that helps small and medium business to become [Intelligent Enterprises](https://github.com/B1SA/hackathon/wiki/BuildBlocks#intelligent-enterprise). You can create it from scratch or base it on a current solution as long as you make use of our [Build Blocks](BuildBlocks)
+A prototype or proof of concept that helps small and medium business to become [Intelligent Enterprises](https://github.com/B1SA/hackathon/wiki/BuildBlocks#intelligent-enterprise). You can create it from scratch or base it on a current solution as long as you make use of our [Building Blocks](BuildingBlocks)
 
 ### What are the awards?
-The 1st place team will come up on stage in the main keynote. It will also receive a kit with several Lenovo products. A Smart Tab with Alexa built in, a Tablet, the AR game Jedi Challenge and a Backpack.
-The winner also receive a voucher of 100% discount for a B1 or ByD SAP Certification of the solution. The other 2 finalists will receive a voucher of 30% off. The vouchers can be claimed if/once the POCs are converted into products within 2019.
+The 1st place team will come up on stage in the main keynote. It will also receive a trophy and a kit with several gadgets:
+* 1 x Bluetooth Waterproof Soundspeaker
+* 1 x Wireless Noise Cancelling Headphones
+* 1 x 4K Drone
+* 2 x SmartWatch & Fitness Tracker
+* 1 x Raspberry Pi Kit
+* 1 x Inkless Bluetooth Portable Printer
 
 ### What are the judgement criteria?
 * Innovation: How creative is the solution? 
