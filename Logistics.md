@@ -1,16 +1,31 @@
-[Overview](Home) | [Logistics](Logistics) | [Build Blocks](BuildBlocks) | [Crew](Crew) | [FAQ](FAQ)
+
+[Overview](Home) | [Logistics](Logistics) | [Building Blocks](BuildingBlocks) | [Crew](Crew) | [FAQ](FAQ)
 
 ## Where and when
-We will host the Hackathon in all 3 locations of the [SMB Summit 2019](https://smbsummit2019.com/locations)
+We will host the Hackathon in all 3 locations of the [SAP SMB Innovation Summit](https://smbinnovationsummit.com/locations)
 
-~~**Location**: Bangkok - Thailand - **March 12th**~~
+**EMEA**: Palma de Mallorca - Spain - **February 19th**
 
-~~**Location**: Nice - France - **April 2nd**~~
+**APJ**: Manila - Philippines - **March 3rd**
 
-~~**Location**: Orlando - USA - **June 18th**~~
+**Americas**: Cancun - Mexico - **March 17th**
+
+
+## Hackathon Registration
+* **EMEA** - [Registration Page](https://hackathon-emea-2020.eventbrite.com)
+* **APJ** - [Registration Page](https://hackathon-apj-2020.eventbrite.com)
+* **Americas** - [Registration Page](https://hackathon-americas-2020.eventbrite.com)
+
+
+**NOTICE** - You **MUST** be a registered SAP SMB Innovation Summit attendee in order to participate of the hackathon. Hackathon tickets without a proper summit registration are not valid
+
+
 
 ## Other info
-Such as hotels, registrations and more. Please refer [SMB Summit 2019 website](https://smbsummit2019.com/locations). You will find videos and pictures of the [previous hackathons in the announcement blog](https://blogs.sap.com/2019/01/03/call-for-participants-smb-summit-2019-hackathon/#videos)
+Such as hotels, summit registrations and more. Please refer to the [SAP SMB Innovation Summit website](https://smbinnovationsummit.com/locations). 
+
+Check out for videos and pictures of the [Hackathon 2019 on this blog](https://blogs.sap.com/2019/01/03/call-for-participants-smb-summit-2019-hackathon/)
+
 
 ## Code of conduct
 (Using the [rOpenSci](http://github.com/ropensci) code of conduct)
