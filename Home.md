@@ -2,7 +2,7 @@
 ### 
 [Overview](Home) | [Logistics](Logistics) | [Building Blocks](BuildingBlocks) | [Crew](Crew) | [FAQ](FAQ)
 
-[![SAP](https://i.imgur.com/qR4amBP.png)](https://sap.com)
+[![SAP](https://i.imgur.com/qR4amBP.png)](https://blogs.sap.com/2019/11/26/call-for-participants-smb-innovation-summit-hackathon-2020/)
 
 *Your chance to experiment with the latest SAP Technologies and support from our experts*
 
