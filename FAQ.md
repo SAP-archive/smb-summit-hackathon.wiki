@@ -43,4 +43,4 @@ Absolutely! This is **THE** activity for developers attending to this year's sum
 Yes, and we highly encourage you to. Even without coding skills, you can contribute with ideas and foment the creativity of your team from a non technical perspective. You can also make the final presentation of the prototype your team developed. A good pitch is a very good skill for wining the hackathon.
 
 ### Who should I contact in case of questions?
-Send an email to ralph[dot]oliveira[at]sap.com or ping me on [Twitter](https://twitter.com/ralphive)
+Send an email to ralph[dot]oliveira[at]sap.com or ping me on [Twitter](https://twitter.com/ralphive). Make sure to also check the [announcement blog](https://blogs.sap.com/2019/11/26/call-for-participants-smb-innovation-summit-hackathon-2020/)
