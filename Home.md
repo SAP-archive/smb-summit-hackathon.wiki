@@ -6,7 +6,7 @@
 
 *Your chance to experiment with the latest SAP Technologies and support from our experts*
 
-During the first day of each [SAP SMB Innovation Summit 2020](https://smbinnovationsummit.com/locations) we will host a creative coding session to enable SAP Partners in how to develop solutions for the Intelligent Enterprise. 
+During the first day of each [SAP SMB Innovation Summit](https://smbinnovationsummit.com) we will host a creative coding session to enable SAP Partners in how to develop solutions for the Intelligent Enterprise. 
 
 Your team will be provided with a set of enablement resources, so called [Building Blocks](BuildingBlocks), to help you get started with technologies like Machine Learning, IoT, Blockchain and others. 
 
