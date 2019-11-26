@@ -27,7 +27,7 @@ This [comprehensive article](https://blogs.sap.com/2018/06/05/loosely-coupled-so
 
 For the Hackathon, We aim to provide you everything needed to make your solution ready to the Intelligent Enterprise:
 * Intelligent Suites: [SAP Business One](https://www.sap.com/uk/products/business-one.html) and [SAP Business ByDesign](https://www.sap.com/uk/products/business-bydesign.html) environments
-* Digital Platform: [SAP Cloud Platform](https://cloudplatform.sap.com/index.html) Environments
+* Digital Platform: [SAP Cloud Platform](https://cloudplatform.sap.com/index.html) trial accounts. But you can also use other hyperscalers like Azure, AWS and GCP.
 * Intelligent Technologies: [Build blocks](BuildBlocks) to plug and play on your code.
 
 
