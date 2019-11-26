@@ -14,7 +14,7 @@ Everybody registered to the [SAP SMB Innovation Summit](https://smbinnovationsum
 No
 
 ### How to register?
-Check the [Logistics page](Logistics) 
+Check the [Logistics page](Logistics#hackathon-registration) 
 
 ### How big are the teams?
 From 1 to 5 people
