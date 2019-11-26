@@ -7,8 +7,6 @@ This project is result of the joined effort of many incredible minds. Some of th
 
 ### Build Block Creations and Environment Setup
 * Ann Zhang
-* Darius Heydarian - [SAP Community](https://people.sap.com/darius.heydarian#overview) | [Twitter](https://twitter.com/dariusheydarian)
-* Duncan Speidel - [SAP Community](https://people.sap.com/duncan.speidel#overview) | [Twitter](https://twitter.com/duncansb1)
 * Eddy Neveux - [SAP Community](https://people.sap.com/edward.neveux#overview) | [Twitter](https://twitter.com/Eddy_Nev)
 * Jacob Tan - [SAP Community](https://people.sap.com/jacobtan89#overview) | [Twitter](https://twitter.com/jacobahtan)
 * Knut Heusermann - [SAP Community](https://people.sap.com/knut.heusermann#overview)
