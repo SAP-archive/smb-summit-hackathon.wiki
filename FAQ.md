@@ -31,6 +31,8 @@ The 1st place team will come up on stage in the main keynote. It will also recei
 * 1 x Raspberry Pi Kit
 * 1 x Inkless Bluetooth Portable Printer
 
+Also, the winner receives a free [SAP Solution Certification](https://www.sap.com/partner/certify-my-solution/icc-finder.html?sort=latest_desc&search=business+one&pdf-asset=481386ed-907c-0010-82c7-eda71af511fa&page=6). The other 2 finalists get 30% discount.
+
 ### What are the judgement criteria?
 * Innovation: How creative is the solution? 
 * Technical achievement: What technological problems had to be overcome to create this product?
