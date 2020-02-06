@@ -6,9 +6,11 @@ This project is result of the joined effort of many incredible minds. Some of th
 * Ralph Oliveira - [SAP Community](https://people.sap.com/ralph#overview) | [Twitter](https://twitter.com/Ralphive)
 
 ### Build Block Creations and Environment Setup
+* Andre Silveira - [SAP Community](https://people.sap.com/andresilveirajr01#overview) | [Twitter](https://twitter.com/AndreSil_B1)
 * Ann Zhang
 * Eddy Neveux - [SAP Community](https://people.sap.com/edward.neveux#overview) | [Twitter](https://twitter.com/Eddy_Nev)
 * Jacob Tan - [SAP Community](https://people.sap.com/jacobtan89#overview) | [Twitter](https://twitter.com/jacobahtan)
+* Jeroen van de Waart - [SAP Community](https://people.sap.com/jeroen.waart#overview) | [Twitter](https://twitter.com/JvandeWaartSBON)
 * Knut Heusermann - [SAP Community](https://people.sap.com/knut.heusermann#overview)
 * Martin Du - [GitHub](https://github.com/martinambition?tab=repositories)
 * Murthy V - [SAP Community](https://people.sap.com/murthy.v#overview)
