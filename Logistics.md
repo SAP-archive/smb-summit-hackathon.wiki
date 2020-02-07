@@ -6,9 +6,9 @@ We will host the Hackathon in all 3 locations of the [SAP SMB Innovation Summit]
 
 **EMEA**: Palma de Mallorca - Spain - **February 19th**
 
-**APJ**: Manila - Philippines - **March 3rd**
-
 **Americas**: Cancun - Mexico - **March 17th**
+
+**APJ**: Manila - Philippines - **June 2nd**
 
 
 ## Hackathon Registration
