@@ -1,4 +1,4 @@
-[Overview](Home) | [Logistics](Logistics) | [Build Blocks](BuildBlocks) | [Crew](Crew) | [FAQ](FAQ)
+[Overview](Home) | [Logistics](Logistics) | [Building Blocks](BuildingBlocks) | [Crew](Crew) | [FAQ](FAQ)
 ## Frequently Asked Questions
 
 ### What is a Hackathon?
