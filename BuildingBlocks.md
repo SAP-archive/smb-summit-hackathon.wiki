@@ -9,17 +9,13 @@ As long as they are simple and straightforward.
 Here are the areas covered, linked to simple overviews:
 * [Alexa Skill Kit (Amazon Echo)](https://developer.amazon.com/alexa-skills-kit)
 * [Blockchain](https://help.sap.com/viewer/p/BLOCKCHAIN_APPLICATION_ENABLEMENT)
-* [Cloud Application Programming Model](https://blogs.sap.com/2018/06/05/introducing-the-new-application-programming-model-for-sap-cloud-platform/)
 * [Cloud Foundry](https://cloudplatform.sap.com/enterprise-paas/cloudfoundry.html)
-* [Cloud Platform Integration](https://www.youtube.com/watch?v=S1gyXjaCGxI)
+* [Cloud Platform Integration](https://github.com/B1SA/hackathon/tree/master/scp-integration)
 * [Internet of Things](https://www.sap.com/uk/products/iot-platform-cloud.html)
-* [Machine Learning](https://github.com/B1SA/hackathon/tree/master/MachineLearning)
-* [Open Connectors](https://blogs.sap.com/2018/06/05/announcing-sap-cloud-platform-open-connectors/)
-* [Qualtrics](https://www.qualtrics.com/)
+* [AWS IoT Buttom](https://github.com/B1SA/hackathon/tree/master/IoTButton)
 * [SAP Conversation UI(chatbot)](https://cai.tools.sap/)
 * [SAP Analytics Cloud](https://www.sapanalytics.cloud/)
 * [SAP Fiori iOS SDK](https://www.youtube.com/watch?v=OKY50mjGs7Q)
-* [SAPUI5 & Fiori](https://sapui5.hana.ondemand.com/)
 
 
 
